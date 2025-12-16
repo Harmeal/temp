@@ -11,5 +11,8 @@ struct temp
 double FahrenheitToCelsius(double f);
 double celsiusToFahrenheit(double celsius);
 double celsiustokelvin(double celsius);
+double KelvinToCelsius(double k);
+double KelvinToFahrenheit(double k);
+double fahrenheitToKelvin(double fahrenheit);
 
 #endif
